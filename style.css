@@ -1,0 +1,95 @@
+body {
+  margin: 2rem;
+  font-family: "agahnsangsoo2012", "jjjgothic", sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+h1,
+h2,
+p,
+ol {
+  margin: 0;
+  font-size: 1em;
+  font-weight: normal;
+}
+
+a {
+  text-underline-offset: 0.35em;
+}
+
+a:visited {
+  color: LinkText;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 13rem;
+  height: auto;
+}
+
+header {
+  min-height: calc(100svh - 4rem);
+  font-size: 2rem;
+  line-height: 1.4;
+}
+
+header img {
+  width: auto;
+  max-width: min(24.5rem, 100%);
+  max-height: max(8rem, calc(100svh - 7rem - 15.4em));
+}
+
+header h1 {
+  margin-top: 1rem;
+}
+
+header p {
+  margin-top: 1rem;
+}
+
+strong {
+  color: #e00000;
+  font-weight: normal;
+}
+
+section {
+  padding-top: 2lh;
+}
+
+footer {
+  padding: 2lh 0;
+}
+
+ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));
+  gap: 1.5rem 1rem;
+  padding: 0;
+  font-size: 1.25rem;
+  list-style-position: inside;
+  text-wrap: balance;
+}
+
+li p {
+  display: inline;
+}
+
+@media (max-aspect-ratio: 3/4) {
+  body {
+    margin: 1.25rem;
+  }
+
+  header {
+    min-height: calc(100svh - 2.5rem);
+    font-size: min(calc((100vw - 2.5rem) / 13), 2rem);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
